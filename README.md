@@ -12,7 +12,7 @@ The dashboard covers every dog food, cat food, pet treat and pet supplement reca
 <!-- STATS:START -->
 | | |
 |---|---|
-| Data through | Nov 20, 2026 (updates every Monday) |
+| Data through | Dec 3, 2026 (updates every Monday) |
 | Pet food recall events | 332 (2003–2026) |
 | Recalled products (SKUs) | 1,918 |
 | Salmonella share of events | 50% |
